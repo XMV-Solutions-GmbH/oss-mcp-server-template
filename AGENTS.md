@@ -12,8 +12,9 @@ This is the canonical, tool-agnostic brief for AI agents working in this repo. C
 
 1. **This file** — what you're reading. AI-specific behaviour for this repo, plus project-specific facts (tech stack, overrides, header values).
 2. **[`ENGINEERING_PRINCIPLES.md`](ENGINEERING_PRINCIPLES.md)** — XMV's project-agnostic engineering baseline. Same in every XMV OSS project. Read it in full: language, status workflow, three test layers, source-control rules, CI vigilance, doc-mirrors-repo, source-of-truth, PR discipline, licensing.
-3. **[`README.md`](README.md)** — what this project is, for an end user.
-4. **[`docs/app-concept.md`](docs/app-concept.md)** — the product/architecture/scope spec.
+3. **[`ENGINEERING_PRINCIPLES.mcp.md`](ENGINEERING_PRINCIPLES.mcp.md)** — topic-specific extension that applies to MCP-server repos: the server's surface (install script, README, tool descriptions, error messages) IS the system prompt of the client AI; naive-agent harness with Eval-Driven Development is how you keep that surface honest; interactive-vs-autonomous mode discipline; surface changes are semver-worthy. Read in addition to the generic baseline.
+4. **[`README.md`](README.md)** — what this project is, for an end user.
+5. **[`docs/app-concept.md`](docs/app-concept.md)** — the product/architecture/scope spec.
 
 Anything that applies to **humans too** lives in `ENGINEERING_PRINCIPLES.md`, not here. This file is for the failure modes and operational rules that are specific to AI agents.
 
